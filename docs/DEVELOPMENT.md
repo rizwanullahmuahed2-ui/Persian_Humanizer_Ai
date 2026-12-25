@@ -194,7 +194,7 @@ uv.lock
 
 ---
 
-Maintained by [Rizwanullah Muahed](https://github.com/rizwanullahmuahed2-ui).
+Maintained by [Rizwanullah Mowahid](https://github.com/rizwanullahmuahed2-ui).
 
 
 ## Checks and research

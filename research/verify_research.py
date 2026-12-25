@@ -15,7 +15,7 @@ def main():
         with path.open('rb')as handle:actual=hashlib.file_digest(handle,'sha256').hexdigest()
         assert actual==expected,'Published file changed: '+name
     metadata=json.loads((REPO/'research/current/metadata.json').read_text())
-    assert metadata['authors']==['Rizwanullah Muahed'] and metadata['instructor_is_coauthor'] is False
+    assert metadata['authors']==['Rizwanullah Mowahid'] and metadata['instructor_is_coauthor'] is False
     project=REPO/'research/revision'
     with tempfile.TemporaryDirectory(prefix='persian-research-check-')as directory:
         root=Path(directory)

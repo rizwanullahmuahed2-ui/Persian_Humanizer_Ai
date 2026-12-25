@@ -1,6 +1,6 @@
 # Retrieval-Guided Persian Rewriting: An Artifact Audit and a Two-Model Controlled Study
 
-**Rizwanullah Muahed**  
+**Rizwanullah Mowahid**  
 Department of Computer Science, Kabul Polytechnic University, Kabul, Afghanistan  
 Corresponding author: rizwanullahmuahed2@gmail.com
 
@@ -298,7 +298,7 @@ Studying Persian rewriting reproducibly requires consistent artifacts, script-aw
 
 **Acknowledgments.** The author thanks his instructor, Abdul Awal Quraishi, for academic guidance.
 
-**Author declarations.** Rizwanullah Muahed is the sole author. Funding, contributions, competing interests, any applicable ethics declaration, and AI-assistance disclosure should be confirmed by the author under the selected journal's policy.
+**Author declarations.** Rizwanullah Mowahid is the sole author. Funding, contributions, competing interests, any applicable ethics declaration, and AI-assistance disclosure should be confirmed by the author under the selected journal's policy.
 
 ## References
 

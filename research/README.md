@@ -2,7 +2,7 @@
 
 The current revision is **Retrieval-Guided Persian Rewriting: An Artifact Audit and a Two-Model Controlled Study**.
 
-**Sole author:** Rizwanullah Muahed. **Instructor and report recipient:** Abdul Awal Quraishi; he is not a coauthor.
+**Sole author:** Rizwanullah Mowahid. **Instructor and report recipient:** Abdul Awal Quraishi; he is not a coauthor.
 
 - [Current article PDF](current/Article.pdf) / [Word](current/Article.docx)
 - [Complete Dari report to the instructor](current/Report_to_Supervisor_Dari.pdf)
@@ -26,6 +26,6 @@ No API key or inference call is needed. The checker verifies saved response hash
 
 ## Historical supplied manuscript
 
-[The original 21-page PDF](Persian_Text_Humanization_Paper.pdf) is retained byte-for-byte. Its printed byline included Abdul Awal Quraishi. The author has explicitly corrected that attribution: the current manuscript has one author, Rizwanullah Muahed, and the instructor is the report recipient. The old printed byline is historical evidence, not the current citation record. [Historical fingerprint and correction](manifest.json).
+[The original 21-page PDF](Persian_Text_Humanization_Paper.pdf) is retained byte-for-byte. Its printed byline included Abdul Awal Quraishi. The author has explicitly corrected that attribution: the current manuscript has one author, Rizwanullah Mowahid, and the instructor is the report recipient. The old printed byline is historical evidence, not the current citation record. [Historical fingerprint and correction](manifest.json).
 
 The application code remains a separate prototype; the research harness under revision/ documents the controlled API experiment. Original corpus and code provenance is pinned to commit feb0f282430b13277c43dd32ca93ceec13c837df in the article.

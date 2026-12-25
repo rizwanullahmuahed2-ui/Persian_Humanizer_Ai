@@ -1,6 +1,6 @@
 # مقاله و گزارش جاری
 
-**نویسنده:** رضوان‌الله موحد (Rizwanullah Muahed).  
+**نویسنده:** رضوان‌الله موحد (Rizwanullah Mowahid).  
 **استاد و دریافت‌کنندهٔ گزارش:** عبدالاول قریشی (Abdul Awal Quraishi). ایشان نویسندهٔ مقاله نیستند.
 
 - [مقالهٔ اصلاح‌شده PDF](Article.pdf) · [Word](Article.docx)

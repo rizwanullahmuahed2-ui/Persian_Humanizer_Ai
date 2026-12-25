@@ -10,18 +10,18 @@
   "publication_venue": null,
   "doi": null,
   "pdf_modified": false,
-  "notes": "The old PDF bytes and printed byline are preserved as historical evidence. The author explicitly corrected current authorship: Rizwanullah Muahed alone. Abdul Awal Quraishi is the instructor and report recipient. Use current/Article.pdf and CITATION.bib for the current revision.",
+  "notes": "The old PDF bytes and printed byline are preserved as historical evidence. The author explicitly corrected current authorship: Rizwanullah Mowahid alone. Abdul Awal Quraishi is the instructor and report recipient. Use current/Article.pdf and CITATION.bib for the current revision.",
   "authors_as_printed_in_historical_pdf": [
     "Rizwanullah Muahed",
     "Abdul Awal Quraishi"
   ],
   "current_author": [
-    "Rizwanullah Muahed"
+    "Rizwanullah Mowahid"
   ],
   "instructor_and_report_recipient": "Abdul Awal Quraishi",
   "instructor_is_coauthor": false,
   "current_revision_metadata": "current/metadata.json",
   "authors": [
-    "Rizwanullah Muahed"
+    "Rizwanullah Mowahid"
   ]
 }

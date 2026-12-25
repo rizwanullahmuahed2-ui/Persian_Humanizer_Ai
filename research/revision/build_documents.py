@@ -114,7 +114,7 @@ def build(md:Path, rtl:bool):
         if shape.width>Cm(16.8):
             ratio=Cm(16.8)/shape.width;shape.width=Cm(16.8);shape.height=int(shape.height*ratio)
     d.core_properties.title=md.read_text().splitlines()[0].lstrip('# ')
-    d.core_properties.author='Rizwanullah Muahed'
+    d.core_properties.author='Rizwanullah Mowahid'
     d.save(docx)
     html=subprocess.check_output(['pandoc',str(md),'--standalone','--embed-resources','--mathml','--resource-path='+str(md.parent),'-t','html5','--metadata','title='+d.core_properties.title],text=True)
     html=re.sub(r'<header id="title-block-header">[\s\S]*?</header>','',html)
@@ -142,7 +142,7 @@ def render(html:Path):
     import io
     pdf=html.with_suffix('.pdf')
     reader=PdfReader(io.BytesIO(pdf.read_bytes()));writer=PdfWriter();writer.clone_document_from_reader(reader)
-    writer.add_metadata({'/Author':'Rizwanullah Muahed','/Title':page_title(html)})
+    writer.add_metadata({'/Author':'Rizwanullah Mowahid','/Title':page_title(html)})
     with pdf.open('wb') as target:writer.write(target)
     print(html.with_suffix('.pdf'))
 

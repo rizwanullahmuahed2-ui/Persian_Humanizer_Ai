@@ -33,7 +33,7 @@ def main():
         if any(part.startswith('.env') or part in {'.git','.venv','__pycache__'} for part in Path(name).parts):continue
         if path.suffix in {'.bin','.pickle','.pyc'}:continue
         dest=PACKAGE/'Persian_Humanizer_Ai'/name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(path,dest)
-    (PACKAGE/'Persian_Humanizer_Ai/HISTORICAL_SNAPSHOT.md').write_text('This directory contains audit inputs from commit feb0f282430b13277c43dd32ca93ceec13c837df. The old PDF and its printed byline are preserved as historical evidence. Current authorship is corrected: Rizwanullah Muahed is the sole author; Abdul Awal Quraishi is his instructor and the report recipient. Use the revised article and current citation. Binary Chroma caches are omitted; the SQLite metadata files are retained for the documented audit.\n')
+    (PACKAGE/'Persian_Humanizer_Ai/HISTORICAL_SNAPSHOT.md').write_text('This directory contains audit inputs from commit feb0f282430b13277c43dd32ca93ceec13c837df. The old PDF and its printed byline are preserved as historical evidence. Current authorship is corrected: Rizwanullah Mowahid is the sole author; Abdul Awal Quraishi is his instructor and the report recipient. Use the revised article and current citation. Binary Chroma caches are omitted; the SQLite metadata files are retained for the documented audit.\n')
     shutil.copy2(OUT/'README_Dari.md',PACKAGE/'README_Dari.md')
     shutil.copy2(OUT/'verify_package.py',PACKAGE/'verify_package.py')
     shutil.copy2(OUT/'PDF_QUALITY_CHECKS.json',PACKAGE/'PDF_QUALITY_CHECKS.json')
@@ -44,7 +44,7 @@ def main():
     a=json.loads((ROOT/'experiments/combined_analysis/analysis.json').read_text());b=json.loads((ROOT/'experiments/numeric_analysis/analysis.json').read_text())
     certificate={'created_at_utc':datetime.now(timezone.utc).isoformat(),'main_query_groups':100,'main_successful_provider_responses':a['validated_responses'],'numeric_query_groups':10,'numeric_successful_provider_responses':b['validated_responses'],'scientific_http_attempts':a['scientific_http_attempts']+b['http_attempts_total'],'preserved_unavailable_model_http404':400,'new_human_ratings':0,'interpretation':'Completed automatic diagnostics and explicitly model-assisted case analysis; no human naturalness accuracy claimed','uncached_success_cost_usd_not_invoice':str(__import__('decimal').Decimal(a['uncached_cost_usd_not_invoice'])+__import__('decimal').Decimal(b['uncached_cost_usd_not_invoice'])),**checks}
     body,bibliography=(ROOT/'manuscript/Revised_Manuscript_EN.md').read_text().split('\n## References\n',1)
-    certificate.update(reference_count=len(re.findall(r'^\[\d+\]',bibliography,re.M)),article_figure_count=len(re.findall(r'!\[Figure \d+\.',body)),authors=['Rizwanullah Muahed'],instructor='Abdul Awal Quraishi',editorial_checks='persian_humanization_revision/editorial_update/COPYEDIT_CHECKS.json')
+    certificate.update(reference_count=len(re.findall(r'^\[\d+\]',bibliography,re.M)),article_figure_count=len(re.findall(r'!\[Figure \d+\.',body)),authors=['Rizwanullah Mowahid'],instructor='Abdul Awal Quraishi',editorial_checks='persian_humanization_revision/editorial_update/COPYEDIT_CHECKS.json')
     (PACKAGE/'COMPLETION_CERTIFICATE.json').write_text(json.dumps(certificate,indent=2)+'\n')
     files={}
     for p in sorted(PACKAGE.rglob('*')):
